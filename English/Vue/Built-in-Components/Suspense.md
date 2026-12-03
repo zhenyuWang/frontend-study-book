@@ -85,3 +85,6 @@ When a revert happens, fallback content will not be immediately displayed. Inste
 The `<Suspense>` component emits 3 events: `pending`, `resolve` and `fallback`. The `pending` event occurs when entering a pending state. The `resolve` event is emitted when new content has finished resolving in the `default` slot. The `fallback` event is fired when the contents of the `fallback` slot are shown.
 
 The events could be used, for example, to show a loading indicator in front of the old DOM while new components are loading.
+
+## Error Handling​
+`<Suspense>` currently does not provide error handling via the component itself - however, you can use the `errorCaptured` option or the `onErrorCaptured()` hook to capture and handle async errors in the parent component of `<Suspense>`.
