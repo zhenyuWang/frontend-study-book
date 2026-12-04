@@ -88,3 +88,31 @@ The events could be used, for example, to show a loading indicator in front of t
 
 ## Error Handling​
 `<Suspense>` currently does not provide error handling via the component itself - however, you can use the `errorCaptured` option or the `onErrorCaptured()` hook to capture and handle async errors in the parent component of `<Suspense>`.
+
+## Combining with Other Components​
+It is common to want to use `<Suspense>` in combination with the `<Transition>` and `<KeepAlive>` components. The nesting order of these components is important to get them all working correctly.
+
+In addition, these components are often used in conjunction with the `<RouterView>` component from Vue Router.
+
+The following example shows how to nest these components so that they all behave as expected. For simpler combinations you can remove the components that you don't need:
+
+```template
+<RouterView v-slot="{ Component }">
+  <template v-if="Component">
+    <Transition mode="out-in">
+      <KeepAlive>
+        <Suspense>
+          <!-- main content -->
+          <component :is="Component"></component>
+
+          <!-- loading state -->
+          <template #fallback>
+            Loading...
+          </template>
+        </Suspense>
+      </KeepAlive>
+    </Transition>
+  </template>
+</RouterView>
+```
+Vue Router has built-in support for lazily loading components using dynamic imports. These are distinct from async components and currently they will not trigger `<Suspense>`. However, they can still have async components as descendants and those can trigger `<Suspense>` in the usual way.

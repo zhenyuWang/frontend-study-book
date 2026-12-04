@@ -4,6 +4,9 @@
 
 # 日志
 
+## 2026.11.27
+[Vue doc Suspense](./English/Vue/Built-in-Components/Suspense.md)
+
 ## 2026.11.26
 [Vue doc Suspense](./English/Vue/Built-in-Components/Suspense.md)
 
