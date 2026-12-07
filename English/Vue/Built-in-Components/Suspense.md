@@ -116,3 +116,16 @@ The following example shows how to nest these components so that they all behave
 </RouterView>
 ```
 Vue Router has built-in support for lazily loading components using dynamic imports. These are distinct from async components and currently they will not trigger `<Suspense>`. However, they can still have async components as descendants and those can trigger `<Suspense>` in the usual way.
+
+## Nested Suspense​
+- Only supported in 3.3+
+When we have multiple async components (common for nested or layout-based routes) like this:
+
+```template
+<Suspense>
+  <component :is="DynamicAsyncOuter">
+    <component :is="DynamicAsyncInner" />
+  </component>
+</Suspense>
+```
+`<Suspense>` creates a boundary that will resolve all the async components down the tree, as expected. However, when we change `DynamicAsyncOuter`, `<Suspense>` awaits it correctly, but when we change `DynamicAsyncInner`, the nested `DynamicAsyncInner` renders an empty node until it has been resolved (instead of the previous one or fallback slot).
