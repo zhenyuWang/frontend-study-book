@@ -4,6 +4,9 @@
 
 # 日志
 
+## 2026.12.8
+[Vue doc Single-File Components](./English/Vue/Scaling-Up/Single-File-Components.md)
+
 ## 2026.12.7
 [Vue doc Single-File Components](./English/Vue/Scaling-Up/Single-File-Components.md)
 
