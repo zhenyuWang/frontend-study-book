@@ -10,3 +10,20 @@ You don't need to install anything on your machine to try out Vue SFCs - there a
   - Closest to local setup
 
 It is also recommended to use these online playgrounds to provide reproductions when reporting bugs.
+
+## Project Scaffolding​
+### Vite​
+Vite is a lightweight and fast build tool with first-class Vue SFC support. It is created by Evan You, who is also the author of Vue!
+
+To get started with Vite + Vue, simply run:
+
+
+```bash
+npm create vue@latest
+```
+This command will install and execute create-vue, the official Vue project scaffolding tool.
+
+- To learn more about Vite, check out the Vite docs.
+- To configure Vue-specific behavior in a Vite project, for example passing options to the Vue compiler, check out the docs for @vitejs/plugin-vue.
+
+Both online playgrounds mentioned above also support downloading files as a Vite project.
