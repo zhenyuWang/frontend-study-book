@@ -27,3 +27,11 @@ This command will install and execute create-vue, the official Vue project scaff
 - To configure Vue-specific behavior in a Vite project, for example passing options to the Vue compiler, check out the docs for @vitejs/plugin-vue.
 
 Both online playgrounds mentioned above also support downloading files as a Vite project.
+
+### 
+Vue CLI is the official webpack-based toolchain for Vue. It is now in maintenance mode and we recommend starting new projects with Vite unless you rely on specific webpack-only features. Vite will provide superior developer experience in most cases.
+
+For information on migrating from Vue CLI to Vite:
+
+- Vue CLI -> Vite Migration Guide from VueSchool.io
+- Tools / Plugins that help with auto migration
