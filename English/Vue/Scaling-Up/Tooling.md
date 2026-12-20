@@ -35,3 +35,14 @@ For information on migrating from Vue CLI to Vite:
 
 - Vue CLI -> Vite Migration Guide from VueSchool.io
 - Tools / Plugins that help with auto migration
+
+### Note on In-Browser Template Compilation​
+When using Vue without a build step, component templates are written either directly in the page's HTML or as inlined JavaScript strings. In such cases, Vue needs to ship the template compiler to the browser in order to perform on-the-fly template compilation. On the other hand, the compiler would be unnecessary if we pre-compile the templates with a build step. To reduce client bundle size, Vue provides different "builds" optimized for different use cases.
+
+- Build files that start with `vue.runtime.*` are runtime-only builds: they do not include the compiler. When using these builds, all templates must be pre-compiled via a build step.
+
+- Build files that do not include `.runtime` are full builds: they include the compiler and support compiling templates directly in the browser. However, they will increase the payload by ~14kb.
+
+Our default tooling setups use the runtime-only build since all templates in SFCs are pre-compiled. If, for some reason, you need in-browser template compilation even with a build step, you can do so by configuring the build tool to alias `vue` to `vue/dist/vue.esm-bundler.js` instead.
+
+If you are looking for a lighter-weight alternative for no-build-step usage, check out petite-vue.
