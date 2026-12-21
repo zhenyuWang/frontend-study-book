@@ -46,3 +46,20 @@ When using Vue without a build step, component templates are written either dire
 Our default tooling setups use the runtime-only build since all templates in SFCs are pre-compiled. If, for some reason, you need in-browser template compilation even with a build step, you can do so by configuring the build tool to alias `vue` to `vue/dist/vue.esm-bundler.js` instead.
 
 If you are looking for a lighter-weight alternative for no-build-step usage, check out petite-vue.
+
+## IDE Support​
+The recommended IDE setup is VS Code + the Vue - Official extension (previously Volar). The extension provides syntax highlighting, TypeScript support, and intellisense for template expressions and component props.
+
+**TIP**
+
+Vue - Official replaces Vetur, our previous official VS Code extension for Vue 2. If you have Vetur currently installed, make sure to disable it in Vue 3 projects.
+
+- WebStorm also provides great built-in support for Vue SFCs.
+
+- Other IDEs that support the Language Service Protocol (LSP) can also leverage Volar's core functionalities via LSP:
+
+    - Sublime Text support via LSP-Volar.
+
+    - vim / Neovim support via coc-volar.
+
+    - emacs support via lsp-mode
