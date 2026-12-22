@@ -63,3 +63,6 @@ Vue - Official replaces Vetur, our previous official VS Code extension for Vue 2
     - vim / Neovim support via coc-volar.
 
     - emacs support via lsp-mode
+
+## Browser Devtools​
+The Vue browser devtools extension allows you to explore a Vue app's component tree, inspect the state of individual components, track state management events, and profile performance.
