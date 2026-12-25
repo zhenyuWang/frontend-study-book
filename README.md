@@ -4,6 +4,9 @@
 
 # 日志
 
+## 2026.12.18
+[Vue doc Tooling](./English/Vue/Scaling-Up/Tooling.md)
+
 ## 2026.12.17
 [Vue doc Tooling](./English/Vue/Scaling-Up/Tooling.md)
 

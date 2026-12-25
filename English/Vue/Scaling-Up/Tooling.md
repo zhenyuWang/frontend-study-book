@@ -73,3 +73,12 @@ Main article: Using Vue with TypeScript.
 - Vue - Official extension provides type checking for SFCs using `<script lang="ts">` blocks, including template expressions and cross-component props validation.
 
 - Use vue-tsc for performing the same type checking from the command line, or for generating `d.ts` files for SFCs.
+
+## Testing​
+Main article: Testing Guide.
+
+- Cypress is recommended for E2E tests. It can also be used for component testing for Vue SFCs via the Cypress Component Test Runner.
+
+- Vitest is a test runner created by Vue / Vite team members that focuses on speed. It is specifically designed for Vite-based applications to provide the same instant feedback loop for unit / component testing.
+
+- Jest can be made to work with Vite via vite-jest. However, this is only recommended if you have existing Jest-based test suites that you need to migrate over to a Vite-based setup, as Vitest provides similar functionalities with a much more efficient integration.
