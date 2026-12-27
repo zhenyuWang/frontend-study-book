@@ -95,3 +95,8 @@ Users previously using Vue CLI may be used to having linters configured via webp
 3. Run ESLint as part of the production build command, so you get full linter feedback before shipping to production.
 
 4. (Optional) Setup tools like lint-staged to automatically lint modified files on git commit.
+
+## Formatting​
+- The Vue - Official VS Code extension provides formatting for Vue SFCs out of the box.
+
+- Alternatively, Prettier provides built-in Vue SFC formatting support.
