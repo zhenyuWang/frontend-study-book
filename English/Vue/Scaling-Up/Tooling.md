@@ -100,3 +100,10 @@ Users previously using Vue CLI may be used to having linters configured via webp
 - The Vue - Official VS Code extension provides formatting for Vue SFCs out of the box.
 
 - Alternatively, Prettier provides built-in Vue SFC formatting support.
+
+## SFC Custom Block Integrations​
+Custom blocks are compiled into imports to the same Vue file with different request queries. It is up to the underlying build tool to handle these import requests.
+
+- If using Vite, a custom Vite plugin should be used to transform matched custom blocks into executable JavaScript. Example
+
+- If using Vue CLI or plain webpack, a webpack loader should be configured to transform the matched blocks. Example
