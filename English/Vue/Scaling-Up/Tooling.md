@@ -107,3 +107,13 @@ Custom blocks are compiled into imports to the same Vue file with different requ
 - If using Vite, a custom Vite plugin should be used to transform matched custom blocks into executable JavaScript. Example
 
 - If using Vue CLI or plain webpack, a webpack loader should be configured to transform the matched blocks. Example
+
+## Lower-Level Packages​
+### @vue/compiler-sfc​
+This package is part of the Vue core monorepo and is always published with the same version as the main `vue` package. It is included as a dependency of the main `vue` package and proxied under `vue/compiler-sfc` so you don't need to install it individually.
+
+The package itself provides lower-level utilities for processing Vue SFCs and is only meant for tooling authors that need to support Vue SFCs in custom tools.
+
+**TIP**
+
+Always prefer using this package via the `vue/compiler-sfc` deep import since this ensures its version is in sync with the Vue runtime.
