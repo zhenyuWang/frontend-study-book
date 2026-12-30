@@ -7,6 +7,9 @@
 ## 2026.12.24
 [Vue doc Tooling](./English/Vue/Scaling-Up/Tooling.md)
 
+## 2026.12.24
+[Vue doc Tooling](./English/Vue/Scaling-Up/Tooling.md)
+
 ## 2026.12.23
 [Vue doc Tooling](./English/Vue/Scaling-Up/Tooling.md)
 

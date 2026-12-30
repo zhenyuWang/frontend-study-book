@@ -117,3 +117,6 @@ The package itself provides lower-level utilities for processing Vue SFCs and is
 **TIP**
 
 Always prefer using this package via the `vue/compiler-sfc` deep import since this ensures its version is in sync with the Vue runtime.
+
+### @vitejs/plugin-vue​
+Official plugin that provides Vue SFC support in Vite.
