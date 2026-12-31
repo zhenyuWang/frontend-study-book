@@ -120,3 +120,6 @@ Always prefer using this package via the `vue/compiler-sfc` deep import since th
 
 ### @vitejs/plugin-vue​
 Official plugin that provides Vue SFC support in Vite.
+
+### vue-loader​
+The official loader that provides Vue SFC support in webpack. If you are using Vue CLI, also see docs on modifying vue-loader options in Vue CLI.
