@@ -123,3 +123,8 @@ Official plugin that provides Vue SFC support in Vite.
 
 ### vue-loader​
 The official loader that provides Vue SFC support in webpack. If you are using Vue CLI, also see docs on modifying vue-loader options in Vue CLI.
+
+## Backend Framework Integrations​
+If you are using Vue with Laravel, the framework ships an official Vite plugin that handles asset bundling and hot-module replacement out of the box.
+
+For any other backend, refer to Vite's Backend Integration guide to wire it up manually.
