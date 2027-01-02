@@ -4,6 +4,9 @@
 
 # 日志
 
+## 2026.12.30
+[Vue doc Routing](./English/Vue/Scaling-Up/Routing.md)
+
 ## 2026.12.29
 [Vue doc Tooling](./English/Vue/Scaling-Up/Tooling.md)
 
